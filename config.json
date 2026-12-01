@@ -1,0 +1,13 @@
+{
+  "model": "models/Qwen3-ASR-1.7B-8bit",
+  "fallback_model": "models/Qwen3-ASR-0.6B-4bit",
+  "language": "zh",
+  "sample_rate": 16000,
+  "channels": 1,
+  "silence_threshold": 0.005,
+  "worker_timeout_seconds": 30,
+  "worker_idle_seconds": 90,
+  "post_release_ms": 1200,
+  "max_session_seconds": 180,
+  "play_sounds": false
+}

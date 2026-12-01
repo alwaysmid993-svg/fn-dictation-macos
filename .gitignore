@@ -1,0 +1,9 @@
+venv/
+models/
+logs/
+*.sock
+*.bak-*
+glossary.candidates.txt
+__pycache__/
+*.pyc
+.DS_Store

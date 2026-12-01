@@ -1,0 +1,10 @@
+mlx>=0.32
+mlx-audio>=0.6.8
+numpy>=1.26
+scipy>=1.10
+sounddevice>=0.5
+pyobjc-framework-Quartz>=10.0
+pyobjc-framework-Cocoa>=10.0
+pyobjc-framework-ApplicationServices>=10.0
+pypinyin>=0.51
+huggingface_hub>=0.24
